@@ -1,0 +1,392 @@
+2026-12-18 17:29:49,490 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:29:49,833 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:29:49,870 | INFO | support_tickets | Ticket retrieved id=42
+2026-12-18 17:29:50,900 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:29:51,248 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:29:51,266 | WARNING | support_tickets | HTTP 404 at GET /tickets/42
+2026-12-18 17:29:52,288 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:29:52,644 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:29:52,675 | INFO | support_tickets | Ticket created successfully id=42
+2026-12-18 17:29:53,696 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:29:54,041 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:29:54,056 | ERROR | support_tickets | Unexpected application exception: RuntimeError
+2026-12-18 17:29:54,734 | INFO | support_tickets | Ticket retrieved id=42
+2026-12-18 17:29:55,419 | WARNING | support_tickets | HTTP 404 at GET /tickets/999
+2026-12-18 17:29:56,101 | INFO | support_tickets | Ticket created successfully id=42
+2026-12-18 17:29:56,825 | ERROR | support_tickets | Unexpected application exception: RuntimeError
+2026-12-18 17:29:57,839 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:29:58,190 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:29:58,200 | ERROR | support_tickets | Unexpected application exception at /tickets: RuntimeError
+2026-12-18 17:29:59,254 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:29:59,264 | WARNING | support_tickets | Duplicate registration attempt
+2026-12-18 17:30:00,296 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:00,308 | WARNING | support_tickets | Duplicate registration attempt
+2026-12-18 17:30:00,652 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:01,681 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:02,030 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:02,737 | WARNING | support_tickets | Invalid login credentials or inactive account
+2026-12-18 17:30:02,739 | WARNING | support_tickets | HTTP 401 at POST /login
+2026-12-18 17:30:03,785 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:04,138 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:04,160 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:30:05,192 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:05,545 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:05,570 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:30:05,583 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:30:06,612 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:06,993 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:07,016 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:30:07,030 | INFO | support_tickets | Ticket retrieved id=1
+2026-12-18 17:30:08,061 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:08,418 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:08,437 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:30:08,453 | INFO | support_tickets | Ticket updated via PUT id=1
+2026-12-18 17:30:09,477 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:09,826 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:09,845 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:30:09,862 | INFO | support_tickets | Ticket updated via PATCH id=1
+2026-12-18 17:30:10,882 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:11,226 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:11,244 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:30:11,261 | INFO | support_tickets | Ticket deleted successfully id=1
+2026-12-18 17:30:11,274 | WARNING | support_tickets | HTTP 404 at GET /tickets/1
+2026-12-18 17:30:11,948 | WARNING | support_tickets | Missing or malformed authentication session
+2026-12-18 17:30:11,949 | WARNING | support_tickets | HTTP 401 at GET /dashboard
+2026-12-18 17:30:12,988 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:13,335 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:13,353 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:30:13,690 | INFO | support_tickets | User logged in successfully id=2
+2026-12-18 17:30:13,703 | WARNING | support_tickets | Forbidden ticket access: user_id=2 ticket_id=1
+2026-12-18 17:30:13,704 | WARNING | support_tickets | HTTP 403 at GET /tickets/1
+2026-12-18 17:30:14,732 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:15,084 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:15,098 | WARNING | support_tickets | Forbidden admin operation user_id=3
+2026-12-18 17:30:15,099 | WARNING | support_tickets | HTTP 403 at GET /admin/dashboard
+2026-12-18 17:30:15,108 | WARNING | support_tickets | Forbidden admin operation user_id=3
+2026-12-18 17:30:15,109 | WARNING | support_tickets | HTTP 403 at GET /admin/users
+2026-12-18 17:30:16,167 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:16,511 | INFO | support_tickets | User logged in successfully id=1
+2026-12-18 17:30:17,614 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:17,966 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:17,977 | INFO | support_tickets | User logged out id=3
+2026-12-18 17:30:17,983 | WARNING | support_tickets | Missing or malformed authentication session
+2026-12-18 17:30:17,985 | WARNING | support_tickets | HTTP 401 at GET /dashboard
+2026-12-18 17:30:17,990 | INFO | support_tickets | User logged out id=None
+2026-12-18 17:30:18,677 | WARNING | support_tickets | Invalid request data at POST /register
+2026-12-18 17:30:19,363 | WARNING | support_tickets | Invalid request data at POST /register
+2026-12-18 17:30:20,044 | WARNING | support_tickets | Invalid request data at POST /register
+2026-12-18 17:30:20,722 | WARNING | support_tickets | Invalid request data at POST /register
+2026-12-18 17:30:21,400 | WARNING | support_tickets | Invalid request data at POST /register
+2026-12-18 17:30:22,411 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:22,754 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:22,768 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-18 17:30:23,788 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:24,133 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:24,148 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-18 17:30:25,175 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:25,520 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:25,535 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-18 17:30:26,556 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:26,900 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:26,914 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-18 17:30:27,932 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:28,279 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:28,294 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-18 17:30:29,306 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:29,663 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:29,683 | WARNING | support_tickets | HTTP 404 at GET /tickets/9999
+2026-12-18 17:30:29,693 | WARNING | support_tickets | HTTP 404 at PUT /tickets/9999
+2026-12-18 17:30:29,704 | WARNING | support_tickets | HTTP 404 at DELETE /tickets/9999
+2026-12-18 17:30:30,713 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:31,057 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:31,075 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:30:31,088 | WARNING | support_tickets | Forbidden admin operation user_id=3
+2026-12-18 17:30:31,090 | WARNING | support_tickets | HTTP 403 at PATCH /admin/tickets/1
+2026-12-18 17:30:31,422 | INFO | support_tickets | User logged in successfully id=1
+2026-12-18 17:30:31,437 | INFO | support_tickets | Administrator updated ticket status/priority id=1 admin=1
+2026-12-18 17:30:31,450 | INFO | support_tickets | Ticket deleted successfully id=1
+2026-12-18 17:30:32,465 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:32,815 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:32,832 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:30:32,850 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:30:32,862 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:30:32,877 | INFO | support_tickets | Ticket updated via PUT id=1
+2026-12-18 17:30:32,889 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:30:32,902 | INFO | support_tickets | Ticket updated via PATCH id=1
+2026-12-18 17:30:32,912 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:30:32,923 | INFO | support_tickets | Ticket deleted successfully id=1
+2026-12-18 17:30:32,933 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:30:34,003 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:34,345 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:34,363 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:30:34,376 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:30:34,712 | INFO | support_tickets | User logged in successfully id=1
+2026-12-18 17:30:34,728 | INFO | support_tickets | Administrator updated ticket status/priority id=1 admin=1
+2026-12-18 17:30:35,064 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:35,077 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:30:36,110 | WARNING | support_tickets | Invalid login credentials or inactive account
+2026-12-18 17:30:36,112 | WARNING | support_tickets | HTTP 401 at POST /login
+2026-12-18 17:30:37,131 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:37,484 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:37,510 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:30:38,564 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:30:38,909 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:30:38,928 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:30:39,260 | INFO | support_tickets | User logged in successfully id=1
+2026-12-18 17:35:32,798 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:33,159 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:33,194 | INFO | support_tickets | Ticket retrieved id=42
+2026-12-18 17:35:34,234 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:34,591 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:34,608 | WARNING | support_tickets | HTTP 404 at GET /tickets/42
+2026-12-18 17:35:35,673 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:36,053 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:36,096 | INFO | support_tickets | Ticket created successfully id=42
+2026-12-18 17:35:37,150 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:37,490 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:37,506 | ERROR | support_tickets | Unexpected application exception: RuntimeError
+2026-12-18 17:35:38,192 | INFO | support_tickets | Ticket retrieved id=42
+2026-12-18 17:35:38,871 | WARNING | support_tickets | HTTP 404 at GET /tickets/999
+2026-12-18 17:35:39,559 | INFO | support_tickets | Ticket created successfully id=42
+2026-12-18 17:35:40,263 | ERROR | support_tickets | Unexpected application exception: RuntimeError
+2026-12-18 17:35:41,300 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:41,649 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:41,663 | ERROR | support_tickets | Unexpected application exception at /tickets: RuntimeError
+2026-12-18 17:35:42,707 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:42,717 | WARNING | support_tickets | Duplicate registration attempt
+2026-12-18 17:35:43,770 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:43,780 | WARNING | support_tickets | Duplicate registration attempt
+2026-12-18 17:35:44,244 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:45,337 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:45,683 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:46,399 | WARNING | support_tickets | Invalid login credentials or inactive account
+2026-12-18 17:35:46,401 | WARNING | support_tickets | HTTP 401 at POST /login
+2026-12-18 17:35:47,423 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:47,775 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:47,797 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:35:48,829 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:49,177 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:49,200 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:35:49,216 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:35:50,255 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:50,605 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:50,627 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:35:50,641 | INFO | support_tickets | Ticket retrieved id=1
+2026-12-18 17:35:51,676 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:52,031 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:52,052 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:35:52,074 | INFO | support_tickets | Ticket updated via PUT id=1
+2026-12-18 17:35:53,130 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:53,482 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:53,503 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:35:53,521 | INFO | support_tickets | Ticket updated via PATCH id=1
+2026-12-18 17:35:54,558 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:54,905 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:54,927 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:35:54,944 | INFO | support_tickets | Ticket deleted successfully id=1
+2026-12-18 17:35:54,957 | WARNING | support_tickets | HTTP 404 at GET /tickets/1
+2026-12-18 17:35:55,649 | WARNING | support_tickets | Missing or malformed authentication session
+2026-12-18 17:35:55,651 | WARNING | support_tickets | HTTP 401 at GET /dashboard
+2026-12-18 17:35:56,673 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:57,024 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:57,043 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:35:57,378 | INFO | support_tickets | User logged in successfully id=2
+2026-12-18 17:35:57,391 | WARNING | support_tickets | Forbidden ticket access: user_id=2 ticket_id=1
+2026-12-18 17:35:57,393 | WARNING | support_tickets | HTTP 403 at GET /tickets/1
+2026-12-18 17:35:58,421 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:35:58,774 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:35:58,789 | WARNING | support_tickets | Forbidden admin operation user_id=3
+2026-12-18 17:35:58,791 | WARNING | support_tickets | HTTP 403 at GET /admin/dashboard
+2026-12-18 17:35:58,801 | WARNING | support_tickets | Forbidden admin operation user_id=3
+2026-12-18 17:35:58,802 | WARNING | support_tickets | HTTP 403 at GET /admin/users
+2026-12-18 17:35:59,822 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:36:00,188 | INFO | support_tickets | User logged in successfully id=1
+2026-12-18 17:36:01,288 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:36:01,757 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:36:01,768 | INFO | support_tickets | User logged out id=3
+2026-12-18 17:36:01,775 | WARNING | support_tickets | Missing or malformed authentication session
+2026-12-18 17:36:01,777 | WARNING | support_tickets | HTTP 401 at GET /dashboard
+2026-12-18 17:36:01,782 | INFO | support_tickets | User logged out id=None
+2026-12-18 17:36:02,467 | WARNING | support_tickets | Invalid request data at POST /register
+2026-12-18 17:36:03,157 | WARNING | support_tickets | Invalid request data at POST /register
+2026-12-18 17:36:03,849 | WARNING | support_tickets | Invalid request data at POST /register
+2026-12-18 17:36:04,558 | WARNING | support_tickets | Invalid request data at POST /register
+2026-12-18 17:36:05,245 | WARNING | support_tickets | Invalid request data at POST /register
+2026-12-18 17:36:06,308 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:36:06,666 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:36:06,683 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-18 17:36:07,708 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:36:08,062 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:36:08,078 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-18 17:36:09,111 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:36:09,466 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:36:09,481 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-18 17:36:10,509 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:36:10,851 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:36:10,867 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-18 17:36:11,887 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:36:12,245 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:36:12,261 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-18 17:36:13,296 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:36:13,642 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:36:13,661 | WARNING | support_tickets | HTTP 404 at GET /tickets/9999
+2026-12-18 17:36:13,675 | WARNING | support_tickets | HTTP 404 at PUT /tickets/9999
+2026-12-18 17:36:13,686 | WARNING | support_tickets | HTTP 404 at DELETE /tickets/9999
+2026-12-18 17:36:14,728 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:36:15,080 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:36:15,102 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:36:15,114 | WARNING | support_tickets | Forbidden admin operation user_id=3
+2026-12-18 17:36:15,116 | WARNING | support_tickets | HTTP 403 at PATCH /admin/tickets/1
+2026-12-18 17:36:15,453 | INFO | support_tickets | User logged in successfully id=1
+2026-12-18 17:36:15,471 | INFO | support_tickets | Administrator updated ticket status/priority id=1 admin=1
+2026-12-18 17:36:15,483 | INFO | support_tickets | Ticket deleted successfully id=1
+2026-12-18 17:36:16,523 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:36:16,867 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:36:16,884 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:36:16,905 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:36:16,918 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:36:16,933 | INFO | support_tickets | Ticket updated via PUT id=1
+2026-12-18 17:36:16,945 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:36:16,959 | INFO | support_tickets | Ticket updated via PATCH id=1
+2026-12-18 17:36:16,972 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:36:16,985 | INFO | support_tickets | Ticket deleted successfully id=1
+2026-12-18 17:36:16,997 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:36:18,018 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:36:18,373 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:36:18,401 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:36:18,414 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:36:18,749 | INFO | support_tickets | User logged in successfully id=1
+2026-12-18 17:36:18,768 | INFO | support_tickets | Administrator updated ticket status/priority id=1 admin=1
+2026-12-18 17:36:19,101 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:36:19,112 | INFO | support_tickets | Tickets retrieved user=3
+2026-12-18 17:36:20,141 | WARNING | support_tickets | Invalid login credentials or inactive account
+2026-12-18 17:36:20,142 | WARNING | support_tickets | HTTP 401 at POST /login
+2026-12-18 17:36:21,203 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:36:21,544 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:36:21,563 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:36:22,611 | INFO | support_tickets | New user registered id=3
+2026-12-18 17:36:22,960 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 17:36:22,980 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 17:36:23,321 | INFO | support_tickets | User logged in successfully id=1
+2026-12-18 18:00:40,868 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:00:41,302 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:00:41,320 | ERROR | support_tickets | Database operation failed: SQLAlchemyError
+2026-12-18 18:00:42,402 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:00:42,739 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:00:42,757 | ERROR | support_tickets | Database operation failed: SQLAlchemyError
+2026-12-18 18:00:43,769 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:00:44,108 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:00:44,128 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 18:00:44,143 | ERROR | support_tickets | Unexpected application exception: RuntimeError
+2026-12-18 18:00:45,137 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:00:45,471 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:00:45,491 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 18:00:45,506 | ERROR | support_tickets | Unexpected application exception: RuntimeError
+2026-12-18 18:00:46,500 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:00:46,834 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:00:46,847 | ERROR | support_tickets | Unexpected application exception: RuntimeError
+2026-12-18 18:00:47,515 | ERROR | support_tickets | Database exception at POST /register: SQLAlchemyError
+2026-12-18 18:00:48,554 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:00:48,891 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:00:48,906 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-18 18:00:49,904 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:00:50,238 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:00:50,252 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-18 18:00:51,274 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:00:51,607 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:00:51,624 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-18 18:04:25,887 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:04:26,256 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:04:26,275 | ERROR | support_tickets | Database operation failed: SQLAlchemyError
+2026-12-18 18:04:27,420 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:04:27,763 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:04:27,780 | ERROR | support_tickets | Database operation failed: SQLAlchemyError
+2026-12-18 18:04:28,799 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:04:29,143 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:04:29,164 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 18:04:29,182 | ERROR | support_tickets | Unexpected application exception: RuntimeError
+2026-12-18 18:04:30,211 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:04:30,563 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:04:30,585 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 18:04:30,602 | ERROR | support_tickets | Unexpected application exception: RuntimeError
+2026-12-18 18:04:31,686 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:04:32,052 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:04:32,068 | ERROR | support_tickets | Unexpected application exception: RuntimeError
+2026-12-18 18:04:32,769 | ERROR | support_tickets | Database exception at POST /register: SQLAlchemyError
+2026-12-18 18:12:05,226 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:12:05,726 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:12:05,742 | ERROR | support_tickets | Database operation failed: SQLAlchemyError
+2026-12-18 18:12:06,789 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:12:07,140 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:12:07,158 | ERROR | support_tickets | Database operation failed: SQLAlchemyError
+2026-12-18 18:12:08,192 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:12:08,578 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:12:08,599 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 18:12:08,616 | ERROR | support_tickets | Unexpected application exception: RuntimeError
+2026-12-18 18:12:09,621 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:12:09,962 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:12:09,981 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 18:12:09,996 | ERROR | support_tickets | Unexpected application exception: RuntimeError
+2026-12-18 18:12:11,014 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:12:11,358 | INFO | support_tickets | User logged in successfully id=3
+2026-12-18 18:12:11,374 | ERROR | support_tickets | Unexpected application exception: RuntimeError
+2026-12-18 18:12:12,062 | ERROR | support_tickets | Database exception at POST /register: SQLAlchemyError
+2026-12-18 18:45:22,897 | INFO | support_tickets | New user registered id=2
+2026-12-18 18:45:24,651 | WARNING | support_tickets | Duplicate registration attempt
+2026-12-18 18:46:02,269 | INFO | support_tickets | New user registered id=3
+2026-12-18 18:46:13,904 | WARNING | support_tickets | Duplicate registration attempt
+2026-12-18 18:48:51,506 | INFO | support_tickets | New user registered id=4
+2026-12-18 18:49:33,932 | INFO | support_tickets | New user registered id=5
+2026-12-18 18:59:28,289 | INFO | support_tickets | User logged in successfully id=2
+2026-12-18 19:02:07,360 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-18 19:02:11,100 | INFO | support_tickets | Ticket created successfully id=2
+2026-12-18 19:03:08,012 | INFO | support_tickets | Tickets retrieved user=2
+2026-12-18 19:03:10,914 | INFO | support_tickets | Tickets retrieved user=2
+2026-12-18 19:08:13,910 | INFO | support_tickets | Ticket retrieved id=1
+2026-12-18 19:09:36,371 | INFO | support_tickets | Ticket updated via PUT id=1
+2026-12-18 19:10:27,722 | INFO | support_tickets | Ticket updated via PATCH id=1
+2026-12-18 19:10:33,964 | INFO | support_tickets | Ticket updated via PATCH id=1
+2026-12-18 19:12:42,801 | INFO | support_tickets | Ticket deleted successfully id=2
+2026-12-18 19:13:30,001 | INFO | support_tickets | User logged out id=2
+2026-12-18 19:17:42,065 | INFO | support_tickets | User logged in successfully id=1
+2026-12-18 19:22:05,526 | INFO | support_tickets | Administrator updated ticket status/priority id=1 admin=1
+2026-12-18 19:23:31,773 | INFO | support_tickets | Administrator updated ticket status/priority id=1 admin=1
+2026-12-18 19:24:22,272 | INFO | support_tickets | Ticket deleted successfully id=1
+2026-12-19 05:09:47,245 | INFO | support_tickets | New user registered id=6
+2026-12-19 05:10:56,560 | INFO | support_tickets | User logged in successfully id=2
+2026-12-19 05:11:34,224 | INFO | support_tickets | Ticket created successfully id=1
+2026-12-19 05:12:13,724 | INFO | support_tickets | User logged out id=2
+2026-12-19 05:12:15,082 | INFO | support_tickets | User logged out id=None
+2026-12-19 05:13:03,081 | WARNING | support_tickets | Invalid request data at POST /register
+2026-12-19 05:14:13,075 | WARNING | support_tickets | Duplicate registration attempt
+2026-12-19 05:14:59,960 | WARNING | support_tickets | Invalid request data at POST /register
+2026-12-19 05:15:52,836 | WARNING | support_tickets | Invalid login credentials or inactive account
+2026-12-19 05:15:52,838 | WARNING | support_tickets | HTTP 401 at POST /login
+2026-12-19 05:17:03,010 | WARNING | support_tickets | Invalid login credentials or inactive account
+2026-12-19 05:17:03,011 | WARNING | support_tickets | HTTP 401 at POST /login
+2026-12-19 05:17:30,115 | INFO | support_tickets | User logged out id=None
+2026-12-19 05:17:48,055 | WARNING | support_tickets | Missing or malformed authentication session
+2026-12-19 05:17:48,057 | WARNING | support_tickets | HTTP 401 at GET /dashboard
+2026-12-19 05:18:33,627 | INFO | support_tickets | User logged in successfully id=2
+2026-12-19 05:18:55,903 | WARNING | support_tickets | Forbidden admin operation user_id=2
+2026-12-19 05:18:55,904 | WARNING | support_tickets | HTTP 403 at GET /admin/dashboard
+2026-12-19 05:19:37,728 | INFO | support_tickets | User logged out id=2
+2026-12-19 05:19:59,559 | INFO | support_tickets | User logged in successfully id=6
+2026-12-19 05:20:24,694 | WARNING | support_tickets | Forbidden ticket access: user_id=6 ticket_id=1
+2026-12-19 05:20:24,696 | WARNING | support_tickets | HTTP 403 at GET /tickets/1
+2026-12-19 05:21:04,179 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-19 05:21:40,330 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-19 05:22:54,208 | WARNING | support_tickets | Invalid request data at POST /tickets
+2026-12-19 05:23:25,913 | WARNING | support_tickets | HTTP 404 at GET /tickets/999
+2026-12-19 05:24:12,893 | WARNING | support_tickets | HTTP 404 at PUT /tickets/9999
+2026-12-19 05:24:45,408 | WARNING | support_tickets | HTTP 404 at DELETE /tickets/99999
+2026-12-19 05:25:29,636 | INFO | support_tickets | Ticket created successfully id=2
+2026-12-19 05:26:13,168 | WARNING | support_tickets | Invalid request data at PUT /tickets/2
+2026-12-19 05:26:59,292 | INFO | support_tickets | User logged out id=6
+2026-12-19 05:27:21,314 | WARNING | support_tickets | Missing or malformed authentication session
+2026-12-19 05:27:21,316 | WARNING | support_tickets | HTTP 401 at GET /tickets
+2026-12-19 05:27:52,762 | INFO | support_tickets | User logged in successfully id=6
+2026-12-19 05:28:42,464 | WARNING | support_tickets | Forbidden admin operation user_id=6
+2026-12-19 05:28:42,466 | WARNING | support_tickets | HTTP 403 at PATCH /admin/tickets/2
+2026-12-19 05:29:17,556 | INFO | support_tickets | User logged out id=6
+2026-12-19 05:29:39,323 | WARNING | support_tickets | Invalid request data at POST /register
