@@ -290,8 +290,9 @@ The application writes timestamped INFO, WARNING, and ERROR events to `logs/appl
 
 ## Git commit History
 
+ 
+ ![Git Commit History] (Submission/Pytest_Results/commit_history.png)
 
-![Git commit](Submission/Pytest_Results/commit_history.png] 
 
 
 ## Conclusion
