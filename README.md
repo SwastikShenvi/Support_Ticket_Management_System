@@ -241,6 +241,9 @@ python -m pytest tests/test_exceptions.py -v -s
 
 `test_mocking.py` checks mocked GET success, GET not found, POST success, and exception handling. `test_exceptions.py` checks the six controlled failure scenarios E01–E06, including safe HTTP 500 responses and actual ERROR logs. The most recently shared exception-test execution reported **6 passed in 7.93 seconds**. A previous run of the main suite reported **42 passed in 50.89 seconds**; rerun the complete suite after adding the exception tests and save its actual output rather than treating the combined total as verified.
 
+![Pytest Results](Submission/Pytest_Results/pytest_res.png)
+
+
 ### Test coverage
 
 - API registration, valid and invalid login, ticket creation, retrieval, PUT, PATCH, deletion, ownership, admin access, logout, validation, dashboards, and cache behavior.
@@ -285,6 +288,8 @@ The application writes timestamped INFO, WARNING, and ERROR events to `logs/appl
 `GET /tickets` uses a process-local dictionary keyed per user with an approximately 60-second TTL. Creating, updating, patching, or deleting a ticket invalidates the relevant owner's cached list. This cache is intentionally simple and is not shared between processes.
 
 
+##Git commit History
+![Git commit](Submission/Pytest_Results/commit_history.png] 
 
 
 ## Conclusion
