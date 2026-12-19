@@ -288,7 +288,9 @@ The application writes timestamped INFO, WARNING, and ERROR events to `logs/appl
 `GET /tickets` uses a process-local dictionary keyed per user with an approximately 60-second TTL. Creating, updating, patching, or deleting a ticket invalidates the relevant owner's cached list. This cache is intentionally simple and is not shared between processes.
 
 
-##Git commit History
+## Git commit History
+
+
 ![Git commit](Submission/Pytest_Results/commit_history.png] 
 
 
